@@ -1,25 +1,64 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Oswald:wght@400;500;700&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Montserrat', sans-serif;
-    background-color: #303030;
+/* ========== DANCE TOUR ========== */
+.dance-tour {
+    background-color: #ff6309;
     color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
 }
 
-h1,
-p {
-    font-family: 'Montserrat', sans-serif;
-}
-
-h2,
-h3,
-button {
+.dance-tour h2 {
     font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.tour-description {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.tour-card {
+    width: 300px;
+    background-color: #303030;
+    overflow: hidden;
+}
+
+.tour-card img {
+    width: 100%;
+    display: block; /* Elimina el espacio fantasma debajo de la imagen */
+}
+
+.card-info {
+    background-color: #303030;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.card-info p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #e0e0e0;
 }
